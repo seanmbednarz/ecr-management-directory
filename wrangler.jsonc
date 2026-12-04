@@ -1,6 +1,9 @@
 {
   // Static-assets-only Worker: serves the Vite build output in ./dist.
   "name": "ecr-management-directory",
+  // ECR Marketing Cloudflare account (marketing@ecrtx.com). Deploy with: wrangler auth activate ecr
+  "account_id": "57f2eaec7c8b98442908994893160020",
+  "routes": [{ "pattern": "management.ecrtx.io", "custom_domain": true }],
   "compatibility_date": "2026-06-01",
   "assets": {
     "directory": "./dist",
