@@ -53,7 +53,7 @@ export const PEOPLE: Person[] = [
   { id: 'jeannette-estrada', name: 'Jeannette Estrada', cred: '', title: 'Assistant Property Manager', dept: 'management', parent: 'danielle-ortiz',
     email: 'jestrada@ecrtx.com', phone: '512-505-2765', mobile: '737-318-3932', linkedin: LI('jeannette-estrada-3364b520'),
     photo: '/Jeannette_Estrada_-_Square.jpg', bio: BIO('jeannette-estrada'), color: '#f15825' },
-  { id: 'katelyn-sims', name: 'Katelyn Sims', cred: '', title: 'Property Assistant', dept: 'management', parent: 'franziska-jackson',
+  { id: 'katelyn-sims', name: 'Katelyn Sims', cred: '', title: 'Property Assistant', dept: 'management', parent: 'chris-standard',
     email: 'ksims@ecrtx.com', phone: '512-505-0003', mobile: '512-525-1959', linkedin: LI('simskatelyn'),
     photo: '/Katelyn_Sims_-_Square.jpg', bio: BIO('katelyn-sims'), color: '#f15825' },
   { id: 'angela-odom-brown', name: 'Angela Odom-Brown', cred: '', title: 'Senior Property Manager', dept: 'management', parent: 'franziska-jackson',
