@@ -99,7 +99,7 @@ export const PEOPLE: Person[] = [
 
   // --- Engineering (engineers report directly to property managers) ---
   // Angela Odom-Brown
-  { id: 'ryan-tamayo', name: 'Ryan Tamayo', cred: '', title: 'Building Engineer', dept: 'management', parent: 'angela-odom-brown',
+  { id: 'ryan-tamayo', name: 'Ryan Tamayo', cred: '', title: 'Senior Building Engineer', dept: 'management', parent: 'angela-odom-brown',
     email: 'rtamayo@ecrtx.com', phone: '512-505-2764', mobile: '512-750-5945', linkedin: LI('ryan-tamayo-3279a5183'),
     photo: '/Ryan_Tamayo_-_Square.jpg', bio: BIO('ryan-tamayo'), color: '#879792' },
   { id: 'daniel-segura', name: 'Daniel Segura', cred: '', title: 'Building Engineer', dept: 'management', parent: 'angela-odom-brown',
