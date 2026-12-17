@@ -123,7 +123,7 @@ export const PEOPLE: Person[] = [
     email: 'baugustin@ecrtx.com', phone: '512-505-2754', mobile: '786-230-4297', linkedin: LI('bradley-augustin-b6559ba5'),
     photo: '/Bradley_Augustin_-_Square.jpg', bio: BIO('bradley-augustin'), color: '#879792' },
   // Chris Standard
-  { id: 'javier-esparza', name: 'Javier Esparza', cred: '', title: 'Building Engineer', dept: 'management', parent: 'chris-standard',
+  { id: 'javier-esparza', name: 'Javier Esparza', cred: '', title: 'Senior Building Engineer', dept: 'management', parent: 'chris-standard',
     email: 'jesparza@ecrtx.com', phone: '512-505-2759', mobile: '512-961-2013', linkedin: '',
     photo: '/Javier_Esparza_-_Square.jpg', bio: BIO('javier-esparza'), color: '#879792' },
   { id: 'chris-pagan', name: 'Chris Pagan', cred: '', title: 'Maintenance Technician', dept: 'management', parent: 'chris-standard',
