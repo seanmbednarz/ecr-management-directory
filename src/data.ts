@@ -131,7 +131,7 @@ export const PEOPLE: Person[] = [
     photo: '/Chris_Pagan_-_Square.jpg', bio: BIO('chris-pagan'), color: '#879792' },
   // Franziska Jackson, roving engineering team
   { id: 'reuben-cadena', name: 'Reuben Cadena', cred: '', title: 'Senior Building Engineer', dept: 'management', parent: 'franziska-jackson',
-    email: 'rcadena@ecrtx.com', phone: '512-505-2758', mobile: '', linkedin: '',
+    email: 'rcadena@ecrtx.com', phone: '512-505-2758', mobile: '512-689-9984', linkedin: '',
     photo: '', bio: '', color: '#879792' },
   { id: 'brandon-meadows', name: 'Brandon Meadows', cred: '', title: 'Building Engineer', dept: 'management', parent: 'franziska-jackson',
     email: 'bmeadows@ecrtx.com', phone: '512-505-0943', mobile: '850-380-6299', linkedin: '',
